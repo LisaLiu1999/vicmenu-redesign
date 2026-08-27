@@ -1,0 +1,33 @@
+VIC MENU WEBSITE — WINDOWS SETUP
+================================
+
+1. Install Node.js 22 or newer:
+   https://nodejs.org/
+
+2. Extract the ZIP file.
+
+3. Open PowerShell inside the extracted main folder.
+   Important: Run the commands in the folder that contains package.json.
+   Do not enter the build or dist folder.
+
+4. Install the website packages:
+
+   npm install
+
+5. Start the website:
+
+   npm run dev
+
+6. Open the local address shown in PowerShell, normally:
+
+   http://localhost:5173
+
+7. Stop the website with:
+
+   Ctrl + C
+
+Main design files:
+- app/page.tsx       Website sections and interactions
+- app/globals.css    Colours, layout, and animations
+- public/assets      Logo and product mockup images
+
